@@ -4,7 +4,7 @@ const express = require("express");
 const {
     listInspections,
     createInspection,
-} = require("../controllers/inspectionController");
+} = require("../controllers/inspectioncontroller");
 
 const router = express.Router();
 
