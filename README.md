@@ -131,7 +131,7 @@ Submit a test complaint through the frontend and confirm that the record appears
 
 Start with potholes and drainage issues in one municipal ward or campus. Have maintenance staff review flagged locations and track time to inspection, repeat complaints after repair, and the share of flags confirmed by staff.
 
-## Team and contributions
+## Team and contribution
 
-- **Tanvi Reddy** — Built the React/Vite frontend and deployed the live CivicLens frontend demo on Vercel.
+- **Tanvi Reddy** — Built the React/Vite frontend, deployed the live demo on Vercel, prepared the hackathon presentation, and edited the demo video.
 - **Vaishnavi Chinta** — Team leader. Built the Node.js and Express backend, set up MongoDB Atlas persistence, and integrated the React frontend with the backend APIs.
