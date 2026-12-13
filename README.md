@@ -133,5 +133,5 @@ Start with potholes and drainage issues in one municipal ward or campus. Have ma
 
 ## Team and contribution
 
-- **Tanvi Reddy** — Built the React/Vite frontend, deployed the live demo on Vercel, prepared the hackathon presentation, and edited the demo video.
 - **Vaishnavi Chinta** — Team leader. Built the Node.js and Express backend, set up MongoDB Atlas persistence, and integrated the React frontend with the backend APIs.
+- **Tanvi Reddy** built the React/Vite frontend and deployed the live demo on Vercel. [View the original frontend commit](https://github.com/vaishnavi-chinta/CivicLens/commit/a7bd4def06a3e471c099314d51ae313f102b7238).
